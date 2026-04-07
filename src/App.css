@@ -1,0 +1,11 @@
+.resultSoldTv {
+    color: green;
+}
+
+.resultPurchasedTv {
+    color:blue;
+}
+
+.remainingToSell {
+    color:red;
+}
