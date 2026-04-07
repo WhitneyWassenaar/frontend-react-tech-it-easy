@@ -1,7 +1,8 @@
 import './App.css';
 import totalSold from "../helper-functions/calculateTotalSoldTv.js";
 import {inventory} from "./constants/inventory.js";
-import totalPurchasedStock from "../helper-functions/calculateTotalPurchasedTv.js";
+import totalPurchasedStock, {remainingToSell} from "../helper-functions/calculateTotalPurchasedTv.js";
+
 
 function App() {
 
@@ -10,6 +11,8 @@ function App() {
         <h1>Begin hier met met maken van de applicatie!</h1>
           <p>Totaal verkochte TV&apos;s: <span className="resultSoldTv">{totalSold(inventory)}</span></p>
           <p>Totaal ingekochte TV&apos;s: <span className="resultPurchasedTv">{totalPurchasedStock(inventory)}</span></p>
+          <p>Totaal nog te verkopen TV&apos;s: <span className="remainingToSell">{remainingToSell(inventory)}</span></p>
+
       </>
   )
 }
