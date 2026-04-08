@@ -4,6 +4,7 @@ import {bestSellingTv, inventory} from "./constants/inventory.js";
 import totalPurchasedStock, {remainingToSell} from "../helper-functions/calculateTotalPurchasedTv.js";
 import generateNameTv from "../helper-functions/generateNameTv.js";
 import toEuroFormat from "../helper-functions/returnEuroFormat.js";
+import generateAvailableScreenSizes from "../helper-functions/generateAvailableScreenSizes.js";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
           <p>Totaal nog te verkopen TV&apos;s: <span className="remainingToSell">{remainingToSell(inventory)}</span></p>
           <div>{generateNameTv(bestSellingTv)}</div>
           <div>{toEuroFormat(bestSellingTv)}</div>
+          <div>{generateAvailableScreenSizes(bestSellingTv)}</div>
       </>
   )
 }
