@@ -1,3 +1,6 @@
+/*==========================
+          1. Text
+==========================*/
 .resultSoldTv {
     color: green;
 }
@@ -9,7 +12,21 @@
 .remainingToSell {
     color:red;
 }
+/*==========================
+     2. Product article
+==========================*/
 
-.productInformation {
+/*----- 2.1 Container -----*/
+.productInformation-article {
     border: 3px solid green;
+}
+
+/*------ 2.1 Wrapper ------*/
+.productInformation-wrapper {
+    border: 3px dashed orange;
+}
+
+/*------- 2.3 Image -------*/
+.productImage {
+    border: 3px dashed blue;
 }

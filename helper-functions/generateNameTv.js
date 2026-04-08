@@ -5,4 +5,9 @@ function generateNameTv(anyTv) {
     const name = `${brand} ${typeTv} - ${nameTv}`;
     return name;
 }
+
+export function generateImg(anyTv){
+    const productImage = anyTv.sourceImg;
+    return productImage;
+}
 export default generateNameTv;
