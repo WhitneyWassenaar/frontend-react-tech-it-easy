@@ -2,10 +2,9 @@ import './App.css';
 import totalSold from "../helper-functions/calculateTotalSoldTv.js";
 import {bestSellingTv, inventory} from "./constants/inventory.js";
 import totalPurchasedStock, {remainingToSell} from "../helper-functions/calculateTotalPurchasedTv.js";
-import generateNameTv from "../helper-functions/generateNameTv.js";
+import generateNameTv, {generateImg} from "../helper-functions/generateNameTv.js";
 import toEuroFormat from "../helper-functions/returnEuroFormat.js";
 import generateAvailableScreenSizes from "../helper-functions/generateAvailableScreenSizes.js";
-import {generateImg} from "../helper-functions/generateNameTv.js";
 
 function App() {
 
@@ -23,7 +22,6 @@ function App() {
                   <div className="available-screen-sizes">{generateAvailableScreenSizes(bestSellingTv)}</div>
               </div>
           </article>
-
       </>
   )
 }
