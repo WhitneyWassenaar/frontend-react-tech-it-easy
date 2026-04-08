@@ -10,13 +10,16 @@ function App() {
 
   return (
       <>
-        <h1>Begin hier met met maken van de applicatie!</h1>
-          <p>Totaal verkochte TV&apos;s: <span className="resultSoldTv">{totalSold(inventory)}</span></p>
-          <p>Totaal ingekochte TV&apos;s: <span className="resultPurchasedTv">{totalPurchasedStock(inventory)}</span></p>
-          <p>Totaal nog te verkopen TV&apos;s: <span className="remainingToSell">{remainingToSell(inventory)}</span></p>
-          <div>{generateNameTv(bestSellingTv)}</div>
-          <div>{toEuroFormat(bestSellingTv)}</div>
-          <div>{generateAvailableScreenSizes(bestSellingTv)}</div>
+          <article className="productInformation">
+              <h1>Begin hier met met maken van de applicatie!</h1>
+              <p>Totaal verkochte TV&apos;s: <span className="resultSoldTv">{totalSold(inventory)}</span></p>
+              <p>Totaal ingekochte TV&apos;s: <span className="resultPurchasedTv">{totalPurchasedStock(inventory)}</span></p>
+              <p>Totaal nog te verkopen TV&apos;s: <span className="remainingToSell">{remainingToSell(inventory)}</span></p>
+              <div>{generateNameTv(bestSellingTv)}</div>
+              <div>{toEuroFormat(bestSellingTv)}</div>
+              <div>{generateAvailableScreenSizes(bestSellingTv)}</div>
+          </article>
+
       </>
   )
 }

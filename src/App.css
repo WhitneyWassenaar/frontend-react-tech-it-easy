@@ -9,3 +9,7 @@
 .remainingToSell {
     color:red;
 }
+
+.productInformation {
+    border: 3px solid green;
+}
