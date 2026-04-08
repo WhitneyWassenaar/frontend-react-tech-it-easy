@@ -1,3 +1,7 @@
+
+:root {
+    --product-article-background-color:#ECEDEE;
+}
 /*==========================
           1. Text
 ==========================*/
@@ -18,15 +22,40 @@
 
 /*----- 2.1 Container -----*/
 .productInformation-article {
-    border: 3px solid green;
+    border: 1px dashed black;
+    border-radius:5px;
+    background-color: var(--product-article-background-color);
+    display: flex;
+    padding: 30px 40px;
+    gap:40px;
 }
 
 /*------ 2.1 Wrapper ------*/
 .productInformation-wrapper {
-    border: 3px dashed orange;
+    /*border: 3px dashed orange;*/
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap:5px;
+    padding: 10px;
 }
 
 /*------- 2.3 Image -------*/
 .productImage {
-    border: 3px dashed blue;
+    /*border: 3px dashed blue;*/
+    flex-basis:250px;
+}
+
+.productImage img {
+    width: 100%;
+}
+
+.name-tv {
+    font-size: 20px;
+}
+
+.product-price {
+    font-weight: 500;
+    font-size: 25px;
 }
