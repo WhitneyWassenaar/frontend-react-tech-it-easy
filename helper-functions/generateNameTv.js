@@ -1,7 +1,7 @@
-function generateNameTv(bestSellingTv) {
-    const brand = bestSellingTv.brand;
-    const typeTv = bestSellingTv.type;
-    const nameTv = bestSellingTv.name;
+function generateNameTv(anyTv) {
+    const brand = anyTv.brand;
+    const typeTv = anyTv.type;
+    const nameTv = anyTv.name;
     const name = `${brand} ${typeTv} - ${nameTv}`;
     return name;
 }
