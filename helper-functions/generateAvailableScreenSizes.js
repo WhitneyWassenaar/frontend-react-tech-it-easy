@@ -3,7 +3,7 @@ function generateAvailableScreenSizes(anyTv) {
 
     for (let i = 0; i < anyTv.availableSizes.length; i++) { // availableSizes is een array. Dus voor alle items in deze array loopt de i er doorheen
         const sizeInInch = anyTv.availableSizes[i]; // schermgrootte wordt al in inch weergegeven.
-        let sizeInCm = sizeInInch * 2.54; // schermgrootte in cm moet nog gecalculeerd worden
+        let sizeInCm = Math.round(sizeInInch * 2.54); // schermgrootte in cm moet nog gecalculeerd worden
         availableSize += `${sizeInInch} inches (${sizeInCm} cm)`; // availableSize is een lege string, maar voor elke item die beschikbaar is in de availableSizes-array. Wordt de informatie in dit format toegevoegd. Omdat er elke keer strings worden toegevoegd zal elke schermgrootte achter de vorige worden geplakt.
 
         if (i < anyTv.availableSizes.length - 1) { // Zie comment onderaan voor uitleg
@@ -23,3 +23,6 @@ export default generateAvailableScreenSizes;
 // 0 < (3 -1) Ja
 // 1 < (3-1) Ja
 // 2 < (3-1) Nee. Dus hier wordt code-blok niet meer uitgevoerd.
+
+// Documentatie
+// Getallen afronden: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/round
