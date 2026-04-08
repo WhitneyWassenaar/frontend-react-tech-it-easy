@@ -3,7 +3,7 @@ import totalSold from "../helper-functions/calculateTotalSoldTv.js";
 import {bestSellingTv, inventory} from "./constants/inventory.js";
 import totalPurchasedStock, {remainingToSell} from "../helper-functions/calculateTotalPurchasedTv.js";
 import generateNameTv from "../helper-functions/generateNameTv.js";
-
+import toEuroFormat from "../helper-functions/returnEuroFormat.js";
 
 function App() {
 
@@ -13,9 +13,8 @@ function App() {
           <p>Totaal verkochte TV&apos;s: <span className="resultSoldTv">{totalSold(inventory)}</span></p>
           <p>Totaal ingekochte TV&apos;s: <span className="resultPurchasedTv">{totalPurchasedStock(inventory)}</span></p>
           <p>Totaal nog te verkopen TV&apos;s: <span className="remainingToSell">{remainingToSell(inventory)}</span></p>
-          <span>{generateNameTv(bestSellingTv)}</span>
-
-
+          <div>{generateNameTv(bestSellingTv)}</div>
+          <div>{toEuroFormat(bestSellingTv)}</div>
       </>
   )
 }
