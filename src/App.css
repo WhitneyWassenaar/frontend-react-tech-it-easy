@@ -28,6 +28,9 @@
     display: flex;
     padding: 30px 40px;
     gap:40px;
+    flex: 0 1 auto; /* flex: <flex-grow> <flex-shrink> <flex-basis>
+                      0 = niet groeien, 1 = mag krimpen, auto = startgrootte gebaseerd op inhoud */
+    max-width: 800px; /* Beperkt de maximale breedte van de container */
 }
 
 /*------ 2.1 Wrapper ------*/
