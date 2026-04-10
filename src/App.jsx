@@ -5,6 +5,8 @@ import totalPurchasedStock, {remainingToSell} from "../helper-functions/calculat
 import generateNameTv, {generateImg} from "../helper-functions/generateNameTv.js";
 import toEuroFormat from "../helper-functions/returnEuroFormat.js";
 import generateAvailableScreenSizes from "../helper-functions/generateAvailableScreenSizes.js";
+import check_icon from "./assets/check.png";
+
 
 function App() {
 
@@ -20,6 +22,7 @@ function App() {
                   <div className="name-tv">{generateNameTv(bestSellingTv)}</div>
                   <div className="product-price">{toEuroFormat(bestSellingTv)}</div>
                   <div className="available-screen-sizes">{generateAvailableScreenSizes(bestSellingTv)}</div>
+                  <p> <img src={String(check_icon)} alt="icon that shows if a feature is present on this particular tv model."/> wifi [not-icon] speech [check-icon] hdr [check-icon] bluetooth [not-icon] ambilight</p>
               </div>
           </article>
       </>
