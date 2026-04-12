@@ -7,7 +7,6 @@ import toEuroFormat from "../helper-functions/returnEuroFormat.js";
 import generateAvailableScreenSizes from "../helper-functions/generateAvailableScreenSizes.js";
 import check_icon from "./assets/check.png";
 
-
 function App() {
 
   return (
