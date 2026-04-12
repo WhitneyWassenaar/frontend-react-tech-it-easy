@@ -1,4 +1,23 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
+.page {
+    display: flex;
+    justify-content: center;
+    border: 2px solid red;
+}
+
+.page__inner {
+    flex-basis:1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 20px;
+    border: 2px dashed green;
+}
 :root {
     --product-article-background-color:#ECEDEE;
 }
@@ -16,11 +35,43 @@
 .remainingToSell {
     color:red;
 }
+
 /*==========================
-     2. Product article
+     2. Grid wrapper
+==========================*/
+.grid {
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 15px;
+}
+
+.grid__statistics {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+.grid--green {
+    border-color: green;
+}
+
+.grid--blue {
+
+}
+
+.grid--red {
+
+}
+/*==========================
+     3. Product article
 ==========================*/
 
-/*----- 2.1 Container -----*/
+/*----- 3.1 Container -----*/
 .productInformation-article {
     border: 1px dashed black;
     border-radius:5px;
@@ -33,7 +84,7 @@
     max-width: 800px; /* Beperkt de maximale breedte van de container */
 }
 
-/*------ 2.1 Wrapper ------*/
+/*------ 3.1 Wrapper ------*/
 .productInformation-wrapper {
     /*border: 3px dashed orange;*/
     display: flex;
@@ -44,9 +95,8 @@
     padding: 10px;
 }
 
-/*------- 2.3 Image -------*/
+/*------- 3.3 Image -------*/
 .productImage {
-    /*border: 3px dashed blue;*/
     flex-basis:250px;
 }
 
@@ -54,7 +104,7 @@
     width: 100%;
 }
 
-.name-tv {
+.tv-model-name {
     font-size: 20px;
 }
 
@@ -82,3 +132,21 @@
 .featuresTv img {
     height: 15px;
 }
+
+
+/*==========================
+          Notities
+==========================*/
+/*
+--- kebab-case of camelCase? ---
+
+
+*/
+
+/*==========================
+          Bronnen
+==========================*/
+/*
+Css Grid: https://www.w3schools.com/css/css_grid.asp
+Learn CSS BEM: https://www.youtube.com/watch?v=YktyUS1Aeo0
+*/
