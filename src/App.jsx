@@ -10,6 +10,10 @@ import not_icon from "./assets/minus.png";
 
 function App() {
 
+    function handlerSortClick(event) {
+        console.log(event.target.textContent);
+    }
+
   return (
       <>
           <p>Totaal verkochte TV&apos;s: <span className="resultSoldTv">{totalSold(inventory)}</span></p>
@@ -31,6 +35,11 @@ function App() {
                   </div>
               </div>
           </article>
+
+
+          <button type="button" onClick={handlerSortClick}>Meest verkocht eerst</button>
+          <button type="button" onClick={handlerSortClick}>Goedkoopste eerst</button>
+          <button type="button" onClick={handlerSortClick}>Meest geschikt voor sport eerst</button>
       </>
   )
 }
