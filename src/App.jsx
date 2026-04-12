@@ -22,14 +22,13 @@ function App() {
                     <h1>Tech it easy dashboard</h1>
                     <h2>Verkoopoverzicht</h2>
                     <div className="grid">
-                        <article className="grid__statistics grid--green">Totaal verkochte TV&apos;s:
+                        <article className="grid__statistics grid--green">Aantal verkochte producten
                             <span className="resultSoldTv">{totalSold(inventory)}</span>
                         </article>
-                        <article className="grid__statistics">Totaal ingekochte TV&apos;s:
+                        <article className="grid__statistics">Aantal ingekochte producten
                             <span className="resultPurchasedTv">{totalPurchasedStock(inventory)}</span>
                         </article>
-                        <article className="grid__statistics">
-                            Totaal nog te verkopen TV&apos;s: <span className="remainingToSell">{remainingToSell(inventory)}</span>
+                        <article className="grid__statistics">Aantal te verkopen producten<span className="remainingToSell">{remainingToSell(inventory)}</span>
                         </article>
                     </div>
 
