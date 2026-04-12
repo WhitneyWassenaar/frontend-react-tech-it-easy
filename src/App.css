@@ -62,3 +62,16 @@
     font-weight: 500;
     font-size: 25px;
 }
+
+.featuresTv {
+    border: 1px solid gray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex: 0 1 auto;
+    max-width: 600px;
+}
+
+.featuresTv img {
+    height: 15px;
+}
