@@ -22,13 +22,13 @@ function App() {
                   <div className="name-tv">{generateNameTv(bestSellingTv)}</div>
                   <div className="product-price">{toEuroFormat(bestSellingTv)}</div>
                   <div className="available-screen-sizes">{generateAvailableScreenSizes(bestSellingTv)}</div>
-                  <p className="featuresTv">
+                  <div className="featuresTv">
                       <span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> wifi</span>
                       <span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/> speech</span>
                       <span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/>  hdr</span>
                       <span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/>  bluetooth</span>
                       <span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/> ambilight</span>
-                  </p>
+                  </div>
               </div>
           </article>
       </>

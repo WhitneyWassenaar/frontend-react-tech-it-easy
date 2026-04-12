@@ -64,12 +64,19 @@
 }
 
 .featuresTv {
-    border: 1px solid gray;
     display: flex;
     justify-content: space-around;
     align-items: center;
+    width:100%;
+}
+
+.featuresTv span {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4px;
     flex: 0 1 auto;
-    max-width:800px;
+    max-width: 100px;
 }
 
 .featuresTv img {
