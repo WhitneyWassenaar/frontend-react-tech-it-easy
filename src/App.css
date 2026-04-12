@@ -25,15 +25,15 @@
           1. Text
 ==========================*/
 .resultSoldTv {
-    color: green;
+    color: #32A194;
 }
 
 .resultPurchasedTv {
-    color:blue;
+    color:#48839A;
 }
 
 .remainingToSell {
-    color:red;
+    color:#E34F2B;
 }
 
 /*==========================
@@ -53,19 +53,29 @@
     justify-content: center;
     align-items: center;
     border: 1px solid;
-    border-radius: 10px;
+    border-radius: 5px;
+    width: 100%;
+    min-height: 200px;
+    text-align: center;
+
 }
 
 .grid--green {
-    border-color: green;
+    border-color: #32A194;
+    color: #32A194;
+    background-color: #EFFBF9;
 }
 
 .grid--blue {
-
+    border-color: #48839A;
+    color: #48839A;
+    background-color: #EFFBF9;
 }
 
 .grid--red {
-
+    border-color: #E34F2B;
+    color: #E34F2B;
+    background-color: #FCF0EB;
 }
 /*==========================
      3. Product article

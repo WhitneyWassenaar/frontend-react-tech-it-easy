@@ -25,10 +25,10 @@ function App() {
                         <article className="grid__statistics grid--green">Aantal verkochte producten
                             <span className="resultSoldTv">{totalSold(inventory)}</span>
                         </article>
-                        <article className="grid__statistics">Aantal ingekochte producten
+                        <article className="grid__statistics grid--blue ">Aantal ingekochte producten
                             <span className="resultPurchasedTv">{totalPurchasedStock(inventory)}</span>
                         </article>
-                        <article className="grid__statistics">Aantal te verkopen producten<span className="remainingToSell">{remainingToSell(inventory)}</span>
+                        <article className="grid__statistics grid--red">Aantal te verkopen producten<span className="remainingToSell">{remainingToSell(inventory)}</span>
                         </article>
                     </div>
 
