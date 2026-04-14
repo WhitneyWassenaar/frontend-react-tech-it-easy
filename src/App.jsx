@@ -62,14 +62,7 @@ function App() {
                     </div>
                 </article>
             </div>
-            <div className="container">
-                <h2>Alle TVs</h2>
-                <div className="button-group">
-                    <button type="button" onClick={handlerSortClick}>Meest verkocht eerst</button>
-                    <button type="button" onClick={handlerSortClick}>Goedkoopste eerst</button>
-                    <button type="button" onClick={handlerSortClick}>Meest geschikt voor sport eerst</button>
-                </div>
-            </div>
+
 
 
                 </div>
