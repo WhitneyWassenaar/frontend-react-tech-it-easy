@@ -8,7 +8,12 @@ import generateAvailableScreenSizes from "../helper-functions/generateAvailableS
 import check_icon from "./assets/check.png";
 import not_icon from "./assets/minus.png";
 
+import showOutcomeInConsole from "./constants/deel2_opdrachten_oefenbestand.js";
+
+
 function App() {
+    showOutcomeInConsole();
+
 
     function handlerSortClick(event) {
         console.log(event.target.textContent);
