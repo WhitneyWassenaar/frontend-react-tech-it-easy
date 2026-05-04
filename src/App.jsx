@@ -14,7 +14,6 @@ import showOutcomeInConsole from "./constants/deel2_opdrachten_oefenbestand.js";
 function App() {
     showOutcomeInConsole();
 
-
     function handlerSortClick(event) {
         console.log(event.target.textContent);
     }
