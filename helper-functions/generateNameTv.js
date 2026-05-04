@@ -6,8 +6,8 @@ function generateNameTv(anyTv) {
     return name;
 }
 
-export function generateImg(anyTv){
-    const productImage = anyTv.sourceImg;
-    return productImage;
-}
+// export function generateImg(anyTv){
+//     const productImage = anyTv.sourceImg;
+//     return productImage;
+// }
 export default generateNameTv;

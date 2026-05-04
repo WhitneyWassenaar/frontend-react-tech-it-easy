@@ -2,13 +2,14 @@ import './App.css';
 import totalSold from "../helper-functions/calculateTotalSoldTv.js";
 import {bestSellingTv, inventory} from "./constants/inventory.js";
 import totalPurchasedStock, {remainingToSell} from "../helper-functions/calculateTotalPurchasedTv.js";
-import generateNameTv, {generateImg} from "../helper-functions/generateNameTv.js";
+import generateNameTv from "../helper-functions/generateNameTv.js";
 import toEuroFormat from "../helper-functions/returnEuroFormat.js";
 import generateAvailableScreenSizes from "../helper-functions/generateAvailableScreenSizes.js";
 import check_icon from "./assets/check.png";
 import not_icon from "./assets/minus.png";
 
 import showOutcomeInConsole from "./constants/deel2_opdrachten_oefenbestand.js";
+
 
 
 function App() {
@@ -44,13 +45,21 @@ function App() {
                                 </div>
                             </article>
                         </div>
+                        {/*Deel 2 opdracht 2a*/}
+                        <h3>Beschikbare merken</h3>
+                        <ul>
+                            {inventory.map((tv) => {
+                                return <li key={`Merkenlijst-${tv.type}`}>{tv.brand}</li>
+                            })}
+                        </ul>
+
                     </div>
 
             <div className="container">
                 <h2>Best verkochte tv</h2>
                 <article className="productInformation-article">
                     <div className="productImage">
-                        <img src={generateImg(bestSellingTv)} alt="Image of the tv shown in this article"/>
+                        <img src={bestSellingTv.sourceImg} alt="Image of the tv shown in this article"/>
                     </div>
                     <div className="productInformation-wrapper">
                         <div className="name-tv">{generateNameTv(bestSellingTv)}</div>
@@ -72,9 +81,28 @@ function App() {
                     <button type="button" onClick={handlerSortClick}>Meest verkocht eerst</button>
                     <button type="button" onClick={handlerSortClick}>Goedkoopste eerst</button>
                     <button type="button" onClick={handlerSortClick}>Meest geschikt voor sport eerst</button>
+
+
+
                 </div>
             </div>
+                    {/*Deel 2 opdracht 2b*/}
+                    {inventory.map((tv) => {
+                        return (
+                            <article className="productInformation-article" key={tv.type}>
+                                <div className="productImage">
+                                    <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
+                                </div>
+                                <div className="productInformation-wrapper">
+                                    <div className="name-tv">{generateNameTv(tv)}</div>
+                                    <div className="product-price">{toEuroFormat(tv)}</div>
+                                    <div className="available-screen-sizes">{generateAvailableScreenSizes(tv)}</div>
 
+                                </div>
+                            </article>
+                        )
+
+                    })}
 
                 </div>
             </div>

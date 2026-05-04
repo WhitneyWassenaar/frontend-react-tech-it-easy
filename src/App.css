@@ -34,6 +34,8 @@
 
 }
 
+
+
 :root {
     --product-article-background-color:#ECEDEE;
 }
@@ -126,6 +128,7 @@
     flex: 0 1 auto; /* flex: <flex-grow> <flex-shrink> <flex-basis>
                       0 = niet groeien, 1 = mag krimpen, auto = startgrootte gebaseerd op inhoud */
     max-width: 800px; /* Beperkt de maximale breedte van de container */
+    width: 100%;
 }
 
 /*------ 3.1 Wrapper ------*/
@@ -146,6 +149,7 @@
 
 .productImage img {
     width: 100%;
+    max-width: 250px;
 }
 
 .tv-model-name {
