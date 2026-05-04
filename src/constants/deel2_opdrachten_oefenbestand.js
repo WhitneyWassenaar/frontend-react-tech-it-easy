@@ -26,6 +26,14 @@ function showOutcomeInConsole() {
         }
     });
     console.log(sportTV);
+
+    const largeTv = inventory.filter((tv) => {
+        const largeScreen = tv.availableSizes.find((size) => {
+            return size >= 65;
+        });
+        return largeScreen
+    })
+    console.log(largeTv);
 }
 
 export  default showOutcomeInConsole;
