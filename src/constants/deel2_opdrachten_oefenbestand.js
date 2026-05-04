@@ -17,6 +17,15 @@ function showOutcomeInConsole() {
 
     });
     console.log(findSpecificModel);
+
+    const sportTV = inventory.map((tv) => {
+        if (tv.refreshRate >= 100) {
+            return {name: `${tv.brand} ${tv.name}`, suitable: true}
+        } else {
+            return {name: `${tv.brand} ${tv.name}`, suitable: false}
+        }
+    });
+    console.log(sportTV);
 }
 
 export  default showOutcomeInConsole;
