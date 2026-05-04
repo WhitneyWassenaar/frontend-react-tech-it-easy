@@ -34,6 +34,17 @@ function showOutcomeInConsole() {
         return largeScreen
     })
     console.log(largeTv);
+
+    const ambilightTV = inventory.filter((tv) => {
+        const optionAmbilight = tv.options.find((option) => {
+            return option.name === "ambiLight";
+        });
+
+        if (optionAmbilight.applicable === true) {
+            return true;
+        }
+    });
+    console.log(ambilightTV);
 }
 
 export  default showOutcomeInConsole;
