@@ -11,6 +11,12 @@ function showOutcomeInConsole() {
         return tv.originalStock === tv.sold;
     });
     console.log(soldOutTv);
+
+    const findSpecificModel = inventory.find((tv) => {
+       return tv.type === "NH3216SMART";
+
+    });
+    console.log(findSpecificModel);
 }
 
 export  default showOutcomeInConsole;
