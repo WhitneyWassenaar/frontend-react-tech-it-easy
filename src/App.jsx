@@ -47,6 +47,7 @@ function App() {
                                 </div>
                             </article>
                         </div>
+
                         {/*Beschikbare merken*/}
                         {/*Deel 2 opdracht 2a*/}
                         <h3>Beschikbare merken</h3>
@@ -55,7 +56,6 @@ function App() {
                                 return <li key={`Merkenlijst-${tv.type}`}>{tv.brand}</li>
                             })}
                         </ul>
-
                     </div>
 
 
@@ -93,36 +93,33 @@ function App() {
                 {/*Deel 2 opdracht 2b*/}
                 {inventory.map((tv) => {
                     return (
-                        <article className="productInformation-article" key={tv.type}>
-                            <div className="productImage">
-                                <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
-                            </div>
-                            <div className="productInformation-wrapper">
-                                <div className="name-tv">{generateNameTv(tv)}</div>
-                                <div className="product-price">{toEuroFormat(tv)}</div>
-                                <div className="available-screen-sizes">{generateAvailableScreenSizes(tv)}</div>
-                                <ul className="options-list">
-                                    {tv.options.map((option) => {
-                                        if (option.applicable === true) {
-                                            return <li key={`${tv.type}-${option.name}`}>
-                                                <img src={check_icon} alt="Icoon aanwezig" className="icon"/>
-                                                {option.name}
-                                            </li>
-                                        } else {
-                                            return  <li key={`${tv.type}-${option.name}`}>
-                                                <img src={not_icon} alt="Icoon: niet aanwezig" className="icon"/>
-                                                {option.name}
-                                            </li>
-                                        }
-                                        })}
-
-                                            </ul>
-
+                        <>
+                            <div className="container">
+                                <h2>Best verkochte tv</h2>
+                                <article className="productInformation-article">
+                                    <div className="productImage">
+                                        <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
+                                    </div>
+                                    <div className="productInformation-wrapper">
+                                        <div className="name-tv">{generateNameTv(tv)}</div>
+                                        <div className="product-price">{toEuroFormat(tv)}</div>
+                                        <div className="available-screen-sizes">{generateAvailableScreenSizes(tv)}</div>
+                                        <div className="featuresTv">
+                                            {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/>wifi</span>*/}
+                                            {/*<span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/> speech</span>*/}
+                                            {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> hdr</span>*/}
+                                            {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> bluetooth</span>*/}
+                                            {/*<span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/>ambilight</span>*/}
                                         </div>
-                                        </article>
-                                        )
+                                    </div>
+                                </article>
+                            </div>
+                        </>
 
-                                        })}
+                    )
+                })}
+
+
             </div>
 
 
