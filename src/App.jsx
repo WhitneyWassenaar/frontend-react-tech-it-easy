@@ -9,6 +9,7 @@ import check_icon from "./assets/check.png";
 import not_icon from "./assets/minus.png";
 
 import showOutcomeInConsole from "./constants/deel2_opdrachten_oefenbestand.js";
+import outOfStock from "./assets/out-of-stock.png";
 
 
 
@@ -16,9 +17,9 @@ function App() {
     // Deel 2 opdracht 1
     showOutcomeInConsole();
 
-    function handlerSortClick(event) {
-        console.log(event.target.textContent);
-    }
+    // function handlerSortClick(event) {
+    //     console.log(event.target.textContent);
+    // }
 
     // Deel 2 opdracht 3a
     function sortBestSeller() {
@@ -44,6 +45,18 @@ function App() {
         });
         console.log("Meest geschikt voor sport", inventory)
     }
+
+    // Bonus 1
+    function sortLargestSize() {
+        inventory.sort((a,b) => {
+            const sizeA = a.availableSizes[a.availableSizes.length-1]
+            const sizeB = b.availableSizes[b.availableSizes.length-1]
+
+            return sizeB - sizeA
+        })
+        console.log("Grootste tvs eerst", inventory)
+    }
+
 
 
 
@@ -114,6 +127,7 @@ function App() {
                     <button type="button" onClick={sortBestSeller}>Meest verkocht eerst</button>
                     <button type="button" onClick={sortCheapest}>Goedkoopste eerst</button>
                     <button type="button" onClick={sortForSport}>Meest geschikt voor sport eerst</button>
+                    <button type="button" onClick={sortLargestSize}>Grootste schermgroottes eerst</button>
 
                 </div>
 
@@ -123,7 +137,11 @@ function App() {
                             <div className="container" key={tv.type}>
                                 <article className="productInformation-article">
                                     <div className="productImage">
-                                        <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
+                                        {tv.originalStock - tv.sold === 0 ? (
+                                                <img src={outOfStock} alt="Out of stock" />
+                                        ): (<img src={tv.sourceImg} alt="Image of the tv shown in this article"/>)}
+
+
                                     </div>
                                     <div className="productInformation-wrapper">
                                         <div className="name-tv">{generateNameTv(tv)}</div>
