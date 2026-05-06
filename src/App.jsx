@@ -120,6 +120,7 @@ function App() {
                     </div>
                 </article>
             </div>
+
                     {/*Alle tvs / buttons*/}
             <div className="container">
                 <h2>Alle TVs</h2>
@@ -169,6 +170,7 @@ function App() {
                     )
                 })}
             </div>
+
                 </div>
             </div>
         </>
