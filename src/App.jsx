@@ -27,7 +27,7 @@ function App() {
             return b.sold - a.sold;
         });
 
-        console.log("Best verkocht eerst", inventory)
+        console.log("Meest verkocht eerst", inventory)
     }
 
     // Deel 2 3b
