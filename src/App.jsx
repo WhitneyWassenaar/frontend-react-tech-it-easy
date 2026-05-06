@@ -104,13 +104,28 @@ function App() {
                                         <div className="name-tv">{generateNameTv(tv)}</div>
                                         <div className="product-price">{toEuroFormat(tv)}</div>
                                         <div className="available-screen-sizes">{generateAvailableScreenSizes(tv)}</div>
-                                        <div className="featuresTv">
+                                        <ul className="option-list">
+                                            {tv.options.map((option) => {
+                                                if (option.applicable === true) {
+                                                    return <li key={`${tv.type}-${tv.name}`}>
+                                                        <img src={check_icon} alt="Icon: aanwezig" className="icon"/>
+                                                        {option.name}
+                                                        </li>
+                                                } else {
+                                                    return <li key={`${tv.type}-${tv.name}`}>
+                                                        <img src={not_icon} alt="Icon: Niet aanwezig" className="icon"/>
+                                                        {option.name}
+                                                    </li>
+                                                }
+                                            })}
+                                        </ul>
+
                                             {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/>wifi</span>*/}
                                             {/*<span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/> speech</span>*/}
                                             {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> hdr</span>*/}
                                             {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> bluetooth</span>*/}
                                             {/*<span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/>ambilight</span>*/}
-                                        </div>
+
                                     </div>
                                 </article>
                             </div>
