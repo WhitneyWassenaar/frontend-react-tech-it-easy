@@ -37,6 +37,14 @@ function App() {
         console.log("Goedkoopste eerst", inventory)
     }
 
+    // Deel 2 3c
+    function sortForSport() {
+        inventory.sort((a, b) => {
+            return b.refreshRate - a.refreshRate
+        });
+        console.log("Meest geschikt voor sport", inventory)
+    }
+
 
 
     return (
@@ -105,7 +113,7 @@ function App() {
                 <div className="button-group">
                     <button type="button" onClick={sortBestSeller}>Meest verkocht eerst</button>
                     <button type="button" onClick={sortCheapest}>Goedkoopste eerst</button>
-                    <button type="button" onClick={handlerSortClick}>Meest geschikt voor sport eerst</button>
+                    <button type="button" onClick={sortForSport}>Meest geschikt voor sport eerst</button>
 
                 </div>
 
