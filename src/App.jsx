@@ -20,6 +20,17 @@ function App() {
         console.log(event.target.textContent);
     }
 
+    // Deel 2 opdracht 3a
+    function sortBestSeller() {
+        inventory.sort((a,b) => {
+            return b.sold - a.sold;
+        });
+
+        console.log("Best verkocht eerst", inventory)
+    }
+
+
+
     return (
         <>
             {/*Verkoop overzicht*/}
@@ -84,7 +95,7 @@ function App() {
             <div className="container">
                 <h2>Alle TVs</h2>
                 <div className="button-group">
-                    <button type="button" onClick={handlerSortClick}>Meest verkocht eerst</button>
+                    <button type="button" onClick={sortBestSeller}>Meest verkocht eerst</button>
                     <button type="button" onClick={handlerSortClick}>Goedkoopste eerst</button>
                     <button type="button" onClick={handlerSortClick}>Meest geschikt voor sport eerst</button>
 
@@ -93,8 +104,7 @@ function App() {
                 {/*Deel 2 opdracht 2b*/}
                 {inventory.map((tv) => {
                     return (
-                        <>
-                            <div className="container">
+                            <div className="container" key={tv.type}>
                                 <article className="productInformation-article">
                                     <div className="productImage">
                                         <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
@@ -106,37 +116,25 @@ function App() {
                                         <ul className="option-list">
                                             {tv.options.map((option) => {
                                                 if (option.applicable === true) {
-                                                    return <li key={`${tv.type}-${tv.name}`}>
+                                                    return <li key={`${tv.type}-${option.name}`}>
                                                         <img src={check_icon} alt="Icon: aanwezig" className="icon"/>
                                                         {option.name}
                                                         </li>
                                                 } else {
-                                                    return <li key={`${tv.type}-${tv.name}`}>
+                                                    return <li key={`${tv.type}-${option.name}`}>
                                                         <img src={not_icon} alt="Icon: Niet aanwezig" className="icon"/>
                                                         {option.name}
                                                     </li>
                                                 }
                                             })}
                                         </ul>
-
-                                            {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/>wifi</span>*/}
-                                            {/*<span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/> speech</span>*/}
-                                            {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> hdr</span>*/}
-                                            {/*<span><img src={String(check_icon)} alt="Icon that shows if a feature is present on this particular tv model."/> bluetooth</span>*/}
-                                            {/*<span><img src={String(not_icon)} alt="icon that shows if a feature is not present on this particular tv model."/>ambilight</span>*/}
-
                                     </div>
                                 </article>
                             </div>
-                        </>
 
                     )
                 })}
-
-
             </div>
-
-
                 </div>
             </div>
         </>
