@@ -13,6 +13,7 @@ import showOutcomeInConsole from "./constants/deel2_opdrachten_oefenbestand.js";
 
 
 function App() {
+    // Deel 2 opdracht 1
     showOutcomeInConsole();
 
     function handlerSortClick(event) {
