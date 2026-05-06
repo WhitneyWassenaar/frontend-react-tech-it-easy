@@ -95,7 +95,6 @@ function App() {
                     return (
                         <>
                             <div className="container">
-                                <h2>Best verkochte tv</h2>
                                 <article className="productInformation-article">
                                     <div className="productImage">
                                         <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
