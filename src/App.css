@@ -183,6 +183,29 @@
     height: 15px;
 }
 
+.option-list {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.option-list li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    white-space: nowrap;
+}
+
+.icon {
+    height: 15px;
+    width: auto;
+}
+
 .button-group {
     display: flex;
     justify-content: flex-start;

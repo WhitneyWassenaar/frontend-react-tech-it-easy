@@ -21,6 +21,7 @@ function App() {
 
     return (
         <>
+            {/*Verkoop overzicht*/}
             <div className="page">
                 <div className="page__inner">
                     <div className="container">
@@ -45,6 +46,7 @@ function App() {
                                 </div>
                             </article>
                         </div>
+                        {/*Beschikbare merken*/}
                         {/*Deel 2 opdracht 2a*/}
                         <h3>Beschikbare merken</h3>
                         <ul>
@@ -55,6 +57,8 @@ function App() {
 
                     </div>
 
+
+            {/*Best verkochte tv*/}
             <div className="container">
                 <h2>Best verkochte tv</h2>
                 <article className="productInformation-article">
@@ -75,6 +79,7 @@ function App() {
                     </div>
                 </article>
             </div>
+                    {/*Alle tvs / buttons*/}
             <div className="container">
                 <h2>Alle TVs</h2>
                 <div className="button-group">
@@ -82,27 +87,43 @@ function App() {
                     <button type="button" onClick={handlerSortClick}>Goedkoopste eerst</button>
                     <button type="button" onClick={handlerSortClick}>Meest geschikt voor sport eerst</button>
 
-
-
                 </div>
+
+                {/*Deel 2 opdracht 2b*/}
+                {inventory.map((tv) => {
+                    return (
+                        <article className="productInformation-article" key={tv.type}>
+                            <div className="productImage">
+                                <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
+                            </div>
+                            <div className="productInformation-wrapper">
+                                <div className="name-tv">{generateNameTv(tv)}</div>
+                                <div className="product-price">{toEuroFormat(tv)}</div>
+                                <div className="available-screen-sizes">{generateAvailableScreenSizes(tv)}</div>
+                                <ul className="options-list">
+                                    {tv.options.map((option) => {
+                                        if (option.applicable === true) {
+                                            return <li key={`${tv.type}-${option.name}`}>
+                                                <img src={check_icon} alt="Icoon aanwezig" className="icon"/>
+                                                {option.name}
+                                            </li>
+                                        } else {
+                                            return  <li key={`${tv.type}-${option.name}`}>
+                                                <img src={not_icon} alt="Icoon: niet aanwezig" className="icon"/>
+                                                {option.name}
+                                            </li>
+                                        }
+                                        })}
+
+                                            </ul>
+
+                                        </div>
+                                        </article>
+                                        )
+
+                                        })}
             </div>
-                    {/*Deel 2 opdracht 2b*/}
-                    {inventory.map((tv) => {
-                        return (
-                            <article className="productInformation-article" key={tv.type}>
-                                <div className="productImage">
-                                    <img src={tv.sourceImg} alt="Image of the tv shown in this article"/>
-                                </div>
-                                <div className="productInformation-wrapper">
-                                    <div className="name-tv">{generateNameTv(tv)}</div>
-                                    <div className="product-price">{toEuroFormat(tv)}</div>
-                                    <div className="available-screen-sizes">{generateAvailableScreenSizes(tv)}</div>
 
-                                </div>
-                            </article>
-                        )
-
-                    })}
 
                 </div>
             </div>
